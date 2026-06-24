@@ -16,12 +16,19 @@ final class MainController extends AbstractController
         ]);
     }
 
-    #[Route('/livreur', name: 'app_livreur')]
-    public function livreur(): Response
+    #[Route('/tips', name: 'app_tips')]
+    public function tips(): Response
     {
-        return $this->render('main/livreur.html.twig', [
+        return $this->render('tips/tips_index.html.twig', [
+            'controller_name' => 'MaiController',
+        ]);
+    }
+
+    #[Route('/quizzes', name: 'app_quizzes')]
+    public function quizzes(): Response
+    {
+        return $this->render('quizzes/quizzes_index.html.twig', [
             'controller_name' => 'MainController',
-            'page_name' => 'Livreur'
         ]);
     }
 }
